@@ -1,2 +1,2 @@
 # XmasLetters
-Kaysville Mecham Family Christmas Letter Repository
+This will be the Kaysville Mecham Family Christmas Letter Repository
